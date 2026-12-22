@@ -1,0 +1,93 @@
+{
+  "funding": [],
+  "apps": [
+    {
+      "id": "spritarium",
+      "repo": "KeoH/Spritarium",
+      "name": "Spritarium",
+      "tagline": "Estudio de pixel art y animación de sprites",
+      "description": "Pixel art y animación por fotogramas con capas no destructivas, timeline matricial, componentes reutilizables, hitboxes, sockets, 9-slice, exportación de Sprite Sheets + JSON y servidor MCP para agentes.",
+      "category": "Arte 2D",
+      "dev_version": "0.1.0",
+      "min_launcher_version": "0.1.0",
+      "user_data_identifier": "com.spritarium.studio",
+      "icon": {
+        "url": "https://keoh.github.io/keoh-game-suite-catalog/icons/spritarium.png",
+        "sha256": "f02205cdce55df695fc169314a10d795a985351b1ead4ced09a7de36370616cc"
+      },
+      "assets": {
+        "linux-x86_64": {
+          "format": "appimage",
+          "pattern": "_amd64\\.AppImage$",
+          "executable": "Spritarium.AppImage"
+        }
+      }
+    },
+    {
+      "id": "animatron",
+      "repo": "KeoH/Animatron",
+      "name": "Animatron",
+      "tagline": "Editor de animación esquelética 2D",
+      "description": "Animación cutout y mesh para videojuegos con núcleo Rust compilado a WebAssembly zero-copy y renderizado WebGL2 en espacio cartesiano Y-Up.",
+      "category": "Animación 2D",
+      "dev_version": "0.1.0",
+      "min_launcher_version": "0.1.0",
+      "user_data_identifier": "dev.animatron.editor",
+      "icon": {
+        "url": "https://keoh.github.io/keoh-game-suite-catalog/icons/animatron.png",
+        "sha256": "4422e1be2c51ee1174c451276bb94a19e11dcb62861e7e31496c63e61bde1e98"
+      },
+      "assets": {
+        "linux-x86_64": {
+          "format": "appimage",
+          "pattern": "_amd64\\.AppImage$",
+          "executable": "Animatron.AppImage"
+        }
+      }
+    },
+    {
+      "id": "celari",
+      "repo": "KeoH/celari",
+      "name": "Celari",
+      "tagline": "Estudio de animación vectorial 2D",
+      "description": "Herramientas vectoriales Bézier, timeline con keyframes, interpolaciones clásicas, símbolos reutilizables, sincronización de audio y CLI/MCP headless escrito en Rust con vello.",
+      "category": "Animación Vectorial",
+      "dev_version": "0.1.0",
+      "min_launcher_version": "0.1.0",
+      "user_data_identifier": "celari",
+      "icon": {
+        "url": "https://keoh.github.io/keoh-game-suite-catalog/icons/celari.png",
+        "sha256": "359caa8bca078988a532d5cc6a86c94c741238ac6469b12a4d3e76e6b23227d6"
+      },
+      "assets": {
+        "linux-x86_64": {
+          "format": "appimage",
+          "pattern": "^Celari-.*-x86_64\\.AppImage$",
+          "executable": "Celari.AppImage"
+        }
+      }
+    },
+    {
+      "id": "divyr",
+      "repo": null,
+      "name": "Divyr Studio",
+      "tagline": "Motor 2D/2.5D/3D e IDE inspirado en DIV",
+      "description": "Runtime en Python 3.12+ con Raylib y físicas Pymunk/Rapier3D junto a un IDE nativo en Rust (egui) con editor FPG, pixel art, tilemaps, audio e inspector IPC en vivo.",
+      "category": "Motor e IDE",
+      "dev_version": "0.11.1",
+      "min_launcher_version": "0.1.0",
+      "user_data_identifier": "divyr-studio",
+      "icon": {
+        "url": "https://keoh.github.io/keoh-game-suite-catalog/icons/divyr.png",
+        "sha256": "e9bd211bb4900c7ac1b0fb6b8b7f69579a85cf454746c763111c43b86ecdabf5"
+      },
+      "assets": {
+        "linux-x86_64": {
+          "format": "appimage",
+          "pattern": "divyr.*\\.AppImage$",
+          "executable": "DivyrStudio.AppImage"
+        }
+      }
+    }
+  ]
+}

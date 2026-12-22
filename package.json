@@ -1,0 +1,17 @@
+{
+  "name": "keoh-game-suite-catalog",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Catálogo remoto firmado con Ed25519 para KeoH Game Suite Launcher",
+  "scripts": {
+    "keygen": "node scripts/keygen.mjs",
+    "keygen:dev": "node scripts/keygen.mjs --write-dev",
+    "sync": "node scripts/sync-catalog.mjs",
+    "sync:dev": "CATALOG_SIGNING_PRIVATE_KEY_PATH=.keys/dev-ed25519.pem ICON_BASE_URL=http://127.0.0.1:4321 node scripts/sync-catalog.mjs",
+    "build:dev": "node scripts/build-dev-catalog.mjs",
+    "serve:dev": "node scripts/serve-dev.mjs",
+    "verify": "node scripts/verify-catalog.mjs",
+    "test": "node --test scripts/sync-catalog.test.mjs"
+  }
+}

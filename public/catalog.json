@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-22T17:45:06.537Z",
+  "funding": [],
+  "apps": [
+    {
+      "id": "spritarium",
+      "name": "Spritarium",
+      "tagline": "Estudio de pixel art y animación de sprites",
+      "description": "Pixel art y animación por fotogramas con capas no destructivas, timeline matricial, componentes reutilizables, hitboxes, sockets, 9-slice, exportación de Sprite Sheets + JSON y servidor MCP para agentes.",
+      "category": "Arte 2D",
+      "latest_version": "0.3.0",
+      "min_launcher_version": "0.1.0",
+      "changelog_url": "https://github.com/KeoH/Spritarium/releases/tag/v0.3.0",
+      "user_data_identifier": "com.spritarium.studio",
+      "icon": {
+        "url": "http://127.0.0.1:4321/icons/spritarium.png",
+        "sha256": "f02205cdce55df695fc169314a10d795a985351b1ead4ced09a7de36370616cc"
+      },
+      "artifacts": {
+        "linux-x86_64": {
+          "format": "appimage",
+          "url": "https://github.com/KeoH/Spritarium/releases/download/v0.3.0/spritarium_0.3.0_amd64.AppImage",
+          "sha256": "7708cabe207a4a2465283dd13e2dfe0314e478ceea707c303f038e476bdaeaa7",
+          "size_bytes": 82385400,
+          "executable": "Spritarium.AppImage"
+        }
+      }
+    },
+    {
+      "id": "celari",
+      "name": "Celari",
+      "tagline": "Estudio de animación vectorial 2D",
+      "description": "Herramientas vectoriales Bézier, timeline con keyframes, interpolaciones clásicas, símbolos reutilizables, sincronización de audio y CLI/MCP headless escrito en Rust con vello.",
+      "category": "Animación Vectorial",
+      "latest_version": "0.1.0",
+      "min_launcher_version": "0.1.0",
+      "changelog_url": "https://github.com/KeoH/Celari/releases/tag/v0.1.0",
+      "user_data_identifier": "celari",
+      "icon": {
+        "url": "http://127.0.0.1:4321/icons/celari.png",
+        "sha256": "359caa8bca078988a532d5cc6a86c94c741238ac6469b12a4d3e76e6b23227d6"
+      },
+      "artifacts": {
+        "linux-x86_64": {
+          "format": "appimage",
+          "url": "https://github.com/KeoH/Celari/releases/download/v0.1.0/Celari-0.1.0-x86_64.AppImage",
+          "sha256": "e0d782d9abc8fbfbb7e2ab7924c4df6087defe80b0f9a32339749de5e5783729",
+          "size_bytes": 17963512,
+          "executable": "Celari.AppImage"
+        }
+      }
+    }
+  ]
+}

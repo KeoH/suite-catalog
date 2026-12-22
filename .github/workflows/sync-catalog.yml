@@ -1,0 +1,99 @@
+name: Sincronizar, Firmar y Desplegar Catálogo
+
+on:
+  # 1. PULL: revisa automáticamente cada hora
+  schedule:
+    - cron: '0 * * * *'
+
+  # 2. PUSH: ejecución inmediata cuando una app hija notifica un release
+  repository_dispatch:
+    types: [app-released]
+
+  # 3. MANUAL: botón "Run workflow" en GitHub
+  workflow_dispatch:
+
+  # 4. CAMBIOS EDITORIALES: al editar el registro, iconos o el propio workflow
+  push:
+    branches: [main]
+    paths:
+      - 'apps-registry.json'
+      - 'public/icons/**'
+      - '.github/workflows/sync-catalog.yml'
+
+concurrency:
+  group: sync-and-deploy-catalog
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    outputs:
+      should_deploy: ${{ steps.check.outputs.should_deploy }}
+    steps:
+      - name: Clonar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Ejecutar tests del sincronizador
+        run: node --test scripts/sync-catalog.test.mjs
+
+      - name: Detectar versiones nuevas y firmar catálogo
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CATALOG_SIGNING_PRIVATE_KEY: ${{ secrets.CATALOG_SIGNING_PRIVATE_KEY }}
+          TARGET_APP_ID: ${{ github.event.client_payload.app_id || '' }}
+        run: node scripts/sync-catalog.mjs
+
+      - name: Guardar cambios y decidir despliegue en Pages
+        id: check
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          CHANGED=false
+          if [[ -n "$(git status --porcelain public/catalog.json public/catalog.json.sig)" ]]; then
+            CHANGED=true
+            git config user.name "catalog-bot[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/catalog.json public/catalog.json.sig
+            git commit -m "chore(catalog): sync releases"
+            git push
+          fi
+
+          if [[ "${CHANGED}" == "true" || "${EVENT_NAME}" == "workflow_dispatch" || "${EVENT_NAME}" == "push" ]]; then
+            echo "should_deploy=true" >> "${GITHUB_OUTPUT}"
+            echo "Se desplegará public/ en GitHub Pages (changed=${CHANGED}, event=${EVENT_NAME})."
+          else
+            echo "should_deploy=false" >> "${GITHUB_OUTPUT}"
+            echo "Sin cambios en el catálogo. Se omite despliegue."
+          fi
+
+      - name: Configurar GitHub Pages
+        if: steps.check.outputs.should_deploy == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: Subir artefacto estático (public/)
+        if: steps.check.outputs.should_deploy == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: sync
+    if: needs.sync.outputs.should_deploy == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Desplegar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
