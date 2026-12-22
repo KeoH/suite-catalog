@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T18:51:07.318Z",
+  "generated_at": "2026-12-22T22:56:00.408Z",
   "funding": [],
   "apps": [
     {
@@ -24,6 +24,30 @@
           "sha256": "7708cabe207a4a2465283dd13e2dfe0314e478ceea707c303f038e476bdaeaa7",
           "size_bytes": 82385400,
           "executable": "Spritarium.AppImage"
+        }
+      }
+    },
+    {
+      "id": "animatron",
+      "name": "Animatron",
+      "tagline": "Editor de animación esquelética 2D",
+      "description": "Animación cutout y mesh para videojuegos con núcleo Rust compilado a WebAssembly zero-copy y renderizado WebGL2 en espacio cartesiano Y-Up.",
+      "category": "Animación 2D",
+      "latest_version": "0.1.1",
+      "min_launcher_version": "0.1.0",
+      "changelog_url": "https://github.com/KeoH/Animatron/releases/tag/v0.1.1",
+      "user_data_identifier": "dev.animatron.editor",
+      "icon": {
+        "url": "https://keoh.github.io/suite-catalog/icons/animatron.png",
+        "sha256": "4422e1be2c51ee1174c451276bb94a19e11dcb62861e7e31496c63e61bde1e98"
+      },
+      "artifacts": {
+        "linux-x86_64": {
+          "format": "appimage",
+          "url": "https://github.com/KeoH/Animatron/releases/download/v0.1.1/animatron_0.1.1_amd64.AppImage",
+          "sha256": "628883a1ebde28df04ef75cb5c25aaf49e804f0aacbf2a8db0b7dc0d593acdb7",
+          "size_bytes": 81250808,
+          "executable": "Animatron.AppImage"
         }
       }
     },
