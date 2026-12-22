@@ -36,10 +36,10 @@ jobs:
       should_deploy: ${{ steps.check.outputs.should_deploy }}
     steps:
       - name: Clonar repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Configurar Node.js 22
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '22'
 
@@ -60,12 +60,22 @@ jobs:
         run: |
           CHANGED=false
           if [[ -n "$(git status --porcelain public/catalog.json public/catalog.json.sig)" ]]; then
-            CHANGED=true
-            git config user.name "catalog-bot[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add public/catalog.json public/catalog.json.sig
-            git commit -m "chore(catalog): sync releases"
-            git push
+            TMP_DIR="$(mktemp -d)"
+            cp public/catalog.json public/catalog.json.sig "${TMP_DIR}/"
+            git checkout -- public/catalog.json public/catalog.json.sig 2>/dev/null || rm -f public/catalog.json public/catalog.json.sig
+            git pull --ff-only origin main
+            cp "${TMP_DIR}/catalog.json" public/catalog.json
+            cp "${TMP_DIR}/catalog.json.sig" public/catalog.json.sig
+            rm -rf "${TMP_DIR}"
+
+            if [[ -n "$(git status --porcelain public/catalog.json public/catalog.json.sig)" ]]; then
+              CHANGED=true
+              git config user.name "catalog-bot[bot]"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git add public/catalog.json public/catalog.json.sig
+              git commit -m "chore(catalog): sync releases"
+              git push origin HEAD:main
+            fi
           fi
 
           if [[ "${CHANGED}" == "true" || "${EVENT_NAME}" == "workflow_dispatch" || "${EVENT_NAME}" == "push" ]]; then
