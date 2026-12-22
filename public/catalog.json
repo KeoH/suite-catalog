@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T17:45:06.537Z",
+  "generated_at": "2026-12-22T18:51:07.318Z",
   "funding": [],
   "apps": [
     {
@@ -14,7 +14,7 @@
       "changelog_url": "https://github.com/KeoH/Spritarium/releases/tag/v0.3.0",
       "user_data_identifier": "com.spritarium.studio",
       "icon": {
-        "url": "http://127.0.0.1:4321/icons/spritarium.png",
+        "url": "https://keoh.github.io/suite-catalog/icons/spritarium.png",
         "sha256": "f02205cdce55df695fc169314a10d795a985351b1ead4ced09a7de36370616cc"
       },
       "artifacts": {
@@ -38,7 +38,7 @@
       "changelog_url": "https://github.com/KeoH/Celari/releases/tag/v0.1.0",
       "user_data_identifier": "celari",
       "icon": {
-        "url": "http://127.0.0.1:4321/icons/celari.png",
+        "url": "https://keoh.github.io/suite-catalog/icons/celari.png",
         "sha256": "359caa8bca078988a532d5cc6a86c94c741238ac6469b12a4d3e76e6b23227d6"
       },
       "artifacts": {
