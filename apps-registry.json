@@ -12,7 +12,7 @@
       "min_launcher_version": "0.1.0",
       "user_data_identifier": "com.spritarium.studio",
       "icon": {
-        "url": "https://keoh.github.io/keoh-game-suite-catalog/icons/spritarium.png",
+        "url": "https://keoh.github.io/suite-catalog/icons/spritarium.png",
         "sha256": "f02205cdce55df695fc169314a10d795a985351b1ead4ced09a7de36370616cc"
       },
       "assets": {
@@ -34,7 +34,7 @@
       "min_launcher_version": "0.1.0",
       "user_data_identifier": "dev.animatron.editor",
       "icon": {
-        "url": "https://keoh.github.io/keoh-game-suite-catalog/icons/animatron.png",
+        "url": "https://keoh.github.io/suite-catalog/icons/animatron.png",
         "sha256": "4422e1be2c51ee1174c451276bb94a19e11dcb62861e7e31496c63e61bde1e98"
       },
       "assets": {
@@ -56,7 +56,7 @@
       "min_launcher_version": "0.1.0",
       "user_data_identifier": "celari",
       "icon": {
-        "url": "https://keoh.github.io/keoh-game-suite-catalog/icons/celari.png",
+        "url": "https://keoh.github.io/suite-catalog/icons/celari.png",
         "sha256": "359caa8bca078988a532d5cc6a86c94c741238ac6469b12a4d3e76e6b23227d6"
       },
       "assets": {
@@ -78,7 +78,7 @@
       "min_launcher_version": "0.1.0",
       "user_data_identifier": "divyr-studio",
       "icon": {
-        "url": "https://keoh.github.io/keoh-game-suite-catalog/icons/divyr.png",
+        "url": "https://keoh.github.io/suite-catalog/icons/divyr.png",
         "sha256": "e9bd211bb4900c7ac1b0fb6b8b7f69579a85cf454746c763111c43b86ecdabf5"
       },
       "assets": {

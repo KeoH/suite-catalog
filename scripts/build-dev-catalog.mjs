@@ -9,7 +9,7 @@ const baseUrlIdx = args.indexOf('--base-url');
 const baseUrl =
   baseUrlIdx >= 0 && args[baseUrlIdx + 1]
     ? args[baseUrlIdx + 1].replace(/\/$/, '')
-    : 'https://keoh.github.io/keoh-game-suite-catalog';
+    : 'https://keoh.github.io/suite-catalog';
 
 const keyPath = process.env.DEV_KEY_PATH || resolve('.keys/dev-ed25519.pem');
 if (!existsSync(keyPath)) {

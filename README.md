@@ -1,6 +1,6 @@
 # KeoH Game Suite — Catálogo Remoto
 
-Repositorio independiente encargado de generar, firmar con **Ed25519** y publicar en **GitHub Pages** (`https://keoh.github.io/keoh-game-suite-catalog/`) el catálogo consumido por **KeoH Game Suite Launcher**.
+Repositorio independiente encargado de generar, firmar con **Ed25519** y publicar en **GitHub Pages** (`https://keoh.github.io/suite-catalog/`) el catálogo consumido por **KeoH Game Suite Launcher**.
 
 ## Estructura
 
@@ -29,7 +29,7 @@ npm run serve:dev
 
 ## Publicación en GitHub Pages (producción)
 
-1. Crea el repositorio `KeoH/keoh-game-suite-catalog` y activa **Settings → Pages → Source: GitHub Actions**.
+1. Crea el repositorio `KeoH/suite-catalog` y activa **Settings → Pages → Source: GitHub Actions**.
 2. Genera un par de claves **de producción**:
    ```bash
    npm run keygen
