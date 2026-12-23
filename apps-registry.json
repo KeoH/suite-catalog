@@ -110,6 +110,28 @@
           "executable": "Atelyr.AppImage"
         }
       }
+    },
+    {
+      "id": "sonatyr",
+      "repo": "KeoH/Sonatyr",
+      "name": "Sonatyr",
+      "tagline": "Estudio local-first de música adaptativa y audio",
+      "description": "Composición de música adaptativa y audio para videojuegos con síntesis SoundFont (.sf2), Piano Roll, partitura, stems y escenas, núcleo Rust reutilizable (sonatyr-core) y proyectos JSON modulares en .sonatyr/ compatibles con Git.",
+      "category": "Audio y Música",
+      "dev_version": "0.1.0",
+      "min_launcher_version": "0.1.0",
+      "user_data_identifier": "dev.sonatyr.studio",
+      "icon": {
+        "url": "https://keoh.github.io/suite-catalog/icons/sonatyr.png",
+        "sha256": "d4f4680316e32a8cf43917aedb37dea62b7986d242ec5f4393765c05a7a464b1"
+      },
+      "assets": {
+        "linux-x86_64": {
+          "format": "appimage",
+          "pattern": "_amd64\\.AppImage$",
+          "executable": "Sonatyr.AppImage"
+        }
+      }
     }
   ]
 }
