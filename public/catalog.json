@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T16:44:10.907Z",
+  "generated_at": "2026-12-23T22:52:35.450Z",
   "funding": [],
   "apps": [
     {
@@ -120,6 +120,30 @@
           "sha256": "82146f428a1f291e1c673a7f57cfa512ddeddac349c3a50e2aad54afded727be",
           "size_bytes": 83384824,
           "executable": "Sonatyr.AppImage"
+        }
+      }
+    },
+    {
+      "id": "lozet",
+      "name": "Lozet",
+      "tagline": "Editor de tilesets, tilemaps y niveles pixel-perfect",
+      "description": "Edición sincronizada de tiles instanciados en vivo (estilo Pyxel Edit), transformaciones D4 sin duplicación, pinceles multitile, auto-tiling 4-bit, capas de entidades, deduplicación en Rust y exportación atómica a JSON, Tiled (.tmj) y Divyr (.tilemap.json + .dfpg).",
+      "category": "Diseño de Niveles",
+      "latest_version": "0.2.1",
+      "min_launcher_version": "0.1.0",
+      "changelog_url": "https://github.com/KeoH/Lozet/releases/tag/v0.2.1",
+      "user_data_identifier": "dev.lozet.studio",
+      "icon": {
+        "url": "https://keoh.github.io/suite-catalog/icons/lozet.png",
+        "sha256": "e3409adedaeb775cf5cbf1a4744c197b7222fc6e28f71fc0171fa9826d3733d8"
+      },
+      "artifacts": {
+        "linux-x86_64": {
+          "format": "appimage",
+          "url": "https://github.com/KeoH/Lozet/releases/download/v0.2.1/lozet_0.2.1_amd64.AppImage",
+          "sha256": "64b41206f8d48c940e57b7b8bd03b375b2f311fed74bfccf6399fdc2aabe4499",
+          "size_bytes": 83139064,
+          "executable": "Lozet.AppImage"
         }
       }
     }
