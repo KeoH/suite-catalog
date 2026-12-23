@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T00:53:23.663Z",
+  "generated_at": "2026-12-23T00:58:06.300Z",
   "funding": [],
   "apps": [
     {
@@ -9,9 +9,9 @@
       "tagline": "Estudio de pixel art y animación de sprites",
       "description": "Pixel art y animación por fotogramas con capas no destructivas, timeline matricial, componentes reutilizables, hitboxes, sockets, 9-slice, exportación de Sprite Sheets + JSON y servidor MCP para agentes.",
       "category": "Arte 2D",
-      "latest_version": "0.1.0",
+      "latest_version": "0.3.0",
       "min_launcher_version": "0.1.0",
-      "changelog_url": "https://github.com/KeoH/Spritarium/releases/tag/v0.1.0",
+      "changelog_url": "https://github.com/KeoH/Spritarium/releases/tag/v0.3.0",
       "user_data_identifier": "com.spritarium.studio",
       "icon": {
         "url": "https://keoh.github.io/suite-catalog/icons/spritarium.png",
@@ -20,9 +20,9 @@
       "artifacts": {
         "linux-x86_64": {
           "format": "appimage",
-          "url": "https://github.com/KeoH/Spritarium/releases/download/v0.1.0/spritarium_0.1.0_amd64.AppImage",
-          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-          "size_bytes": 0,
+          "url": "https://github.com/KeoH/Spritarium/releases/download/v0.3.0/spritarium_0.3.0_amd64.AppImage",
+          "sha256": "7708cabe207a4a2465283dd13e2dfe0314e478ceea707c303f038e476bdaeaa7",
+          "size_bytes": 82385400,
           "executable": "Spritarium.AppImage"
         }
       }
@@ -59,7 +59,7 @@
       "category": "Animación Vectorial",
       "latest_version": "0.1.0",
       "min_launcher_version": "0.1.0",
-      "changelog_url": "https://github.com/KeoH/celari/releases/tag/v0.1.0",
+      "changelog_url": "https://github.com/KeoH/Celari/releases/tag/v0.1.0",
       "user_data_identifier": "celari",
       "icon": {
         "url": "https://keoh.github.io/suite-catalog/icons/celari.png",
@@ -68,34 +68,10 @@
       "artifacts": {
         "linux-x86_64": {
           "format": "appimage",
-          "url": "https://github.com/KeoH/celari/releases/download/v0.1.0/Celari-0.1.0-x86_64.AppImage",
-          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-          "size_bytes": 0,
+          "url": "https://github.com/KeoH/Celari/releases/download/v0.1.0/Celari-0.1.0-x86_64.AppImage",
+          "sha256": "e0d782d9abc8fbfbb7e2ab7924c4df6087defe80b0f9a32339749de5e5783729",
+          "size_bytes": 17963512,
           "executable": "Celari.AppImage"
-        }
-      }
-    },
-    {
-      "id": "divyr",
-      "name": "Divyr Studio",
-      "tagline": "Motor 2D/2.5D/3D e IDE inspirado en DIV",
-      "description": "Runtime en Python 3.12+ con Raylib y físicas Pymunk/Rapier3D junto a un IDE nativo en Rust (egui) con editor FPG, pixel art, tilemaps, audio e inspector IPC en vivo.",
-      "category": "Motor e IDE",
-      "latest_version": "0.11.1",
-      "min_launcher_version": "0.1.0",
-      "changelog_url": "https://github.com/KeoH",
-      "user_data_identifier": "divyr-studio",
-      "icon": {
-        "url": "https://keoh.github.io/suite-catalog/icons/divyr.png",
-        "sha256": "e9bd211bb4900c7ac1b0fb6b8b7f69579a85cf454746c763111c43b86ecdabf5"
-      },
-      "artifacts": {
-        "linux-x86_64": {
-          "format": "appimage",
-          "url": "https://github.com/KeoH/divyr/releases/download/v0.11.1/divyr_0.11.1_amd64.AppImage",
-          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-          "size_bytes": 0,
-          "executable": "DivyrStudio.AppImage"
         }
       }
     },
@@ -105,9 +81,9 @@
       "tagline": "Estudio local-first de GDD, Kanban y Assets",
       "description": "Documentación viva GDD con wikilinks y backlinks, tablero Kanban, enfoque de hoy y seguimiento de assets/placeholders sobre archivos Markdown compatibles con Git.",
       "category": "Diseño y Producción",
-      "latest_version": "0.1.0",
+      "latest_version": "0.2.0",
       "min_launcher_version": "0.1.0",
-      "changelog_url": "https://github.com/KeoH/atelyr/releases/tag/v0.1.0",
+      "changelog_url": "https://github.com/KeoH/atelyr/releases/tag/v0.2.0",
       "user_data_identifier": "dev.atelyr.studio",
       "icon": {
         "url": "https://keoh.github.io/suite-catalog/icons/atelyr.png",
@@ -116,9 +92,9 @@
       "artifacts": {
         "linux-x86_64": {
           "format": "appimage",
-          "url": "https://github.com/KeoH/atelyr/releases/download/v0.1.0/atelyr_0.1.0_amd64.AppImage",
-          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-          "size_bytes": 0,
+          "url": "https://github.com/KeoH/atelyr/releases/download/v0.2.0/atelyr_0.2.0_amd64.AppImage",
+          "sha256": "9cb9fa8c7ee2945203ca12add6663216746ffd3e755c951e4b74f7432a9bf50d",
+          "size_bytes": 83716600,
           "executable": "Atelyr.AppImage"
         }
       }
