@@ -154,6 +154,28 @@
           "executable": "Lozet.AppImage"
         }
       }
+    },
+    {
+      "id": "cinetyr",
+      "repo": "KeoH/Cinetyr",
+      "name": "Cinetyr",
+      "tagline": "Compositor de vídeo y postproducción no lineal",
+      "description": "Montaje y postproducción no lineal para secuencias PNG de Celari, capas con transparencia y modos de mezcla, etalonaje en tiempo real con WebGL2, mezcla de audio, subtítulos (.srt) y exportación FFmpeg para cinemáticas de Divyr (con CLI/MCP headless).",
+      "category": "Vídeo y Cinemáticas",
+      "dev_version": "0.1.0",
+      "min_launcher_version": "0.1.0",
+      "user_data_identifier": "dev.cinetyr.studio",
+      "icon": {
+        "url": "https://keoh.github.io/suite-catalog/icons/cinetyr.png",
+        "sha256": "173edabaffe266c497dea90d13c0f21e8aba1207e85be94849d3f4e955d9dd4a"
+      },
+      "assets": {
+        "linux-x86_64": {
+          "format": "appimage",
+          "pattern": "_amd64\\.AppImage$",
+          "executable": "Cinetyr.AppImage"
+        }
+      }
     }
   ]
 }
