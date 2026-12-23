@@ -88,6 +88,28 @@
           "executable": "DivyrStudio.AppImage"
         }
       }
+    },
+    {
+      "id": "atelyr",
+      "repo": "KeoH/atelyr",
+      "name": "Atelyr",
+      "tagline": "Estudio local-first de GDD, Kanban y Assets",
+      "description": "Documentación viva GDD con wikilinks y backlinks, tablero Kanban, enfoque de hoy y seguimiento de assets/placeholders sobre archivos Markdown compatibles con Git.",
+      "category": "Diseño y Producción",
+      "dev_version": "0.1.0",
+      "min_launcher_version": "0.1.0",
+      "user_data_identifier": "dev.atelyr.studio",
+      "icon": {
+        "url": "https://keoh.github.io/suite-catalog/icons/atelyr.png",
+        "sha256": "74a2ca3e586e85626d5318bdd3cf638b87f3ed063d050d70ec52b34503e3e9fa"
+      },
+      "assets": {
+        "linux-x86_64": {
+          "format": "appimage",
+          "pattern": "_amd64\\.AppImage$",
+          "executable": "Atelyr.AppImage"
+        }
+      }
     }
   ]
 }
