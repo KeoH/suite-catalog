@@ -2,7 +2,7 @@
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { signCatalogBytes } from './sync-catalog.mjs';
+import { buildCatalogAppEntry, signCatalogBytes } from './sync-catalog.mjs';
 
 const args = process.argv.slice(2);
 const baseUrlIdx = args.indexOf('--base-url');
@@ -40,7 +40,7 @@ const catalog = {
           : `${appDef.id}_${version}_amd64.AppImage`;
       const url = appDef.repo
         ? `https://github.com/${appDef.repo}/releases/download/v${version}/${dummyName}`
-        : `https://github.com/KeoH/divyr/releases/download/v${version}/${dummyName}`;
+        : `https://github.com/KeoH/${appDef.id}/releases/download/v${version}/${dummyName}`;
 
       artifacts[platformKey] = {
         format: spec.format,
@@ -51,25 +51,17 @@ const catalog = {
       };
     }
 
-    return {
-      id: appDef.id,
-      name: appDef.name,
-      tagline: appDef.tagline,
-      description: appDef.description,
-      category: appDef.category,
-      latest_version: version,
-      min_launcher_version: appDef.min_launcher_version ?? '0.1.0',
-      changelog_url: appDef.repo
+    return buildCatalogAppEntry(appDef, {
+      latestVersion: version,
+      changelogUrl: appDef.repo
         ? `https://github.com/${appDef.repo}/releases/tag/v${version}`
         : 'https://github.com/KeoH',
-      user_data_identifier: appDef.user_data_identifier,
       icon: {
         url: `${baseUrl}/icons/${appDef.id}.png`,
         sha256: iconSha,
       },
-      ...(appDef.funding ? { funding: appDef.funding } : {}),
       artifacts,
-    };
+    });
   }),
 };
 

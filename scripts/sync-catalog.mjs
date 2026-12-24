@@ -51,6 +51,29 @@ export function isPlaceholderApp(app) {
   return Object.values(app?.artifacts ?? {}).some((a) => a?.sha256 === zeroHash);
 }
 
+export function buildCatalogAppEntry(appDef, { latestVersion, changelogUrl, icon, artifacts }) {
+  const i18n =
+    appDef.i18n && typeof appDef.i18n === 'object' && Object.keys(appDef.i18n).length > 0
+      ? { i18n: appDef.i18n }
+      : {};
+
+  return {
+    id: appDef.id,
+    name: appDef.name,
+    tagline: appDef.tagline,
+    description: appDef.description,
+    category: appDef.category,
+    ...i18n,
+    latest_version: latestVersion,
+    min_launcher_version: appDef.min_launcher_version ?? '0.1.0',
+    changelog_url: changelogUrl,
+    user_data_identifier: appDef.user_data_identifier,
+    icon,
+    ...(appDef.funding ? { funding: appDef.funding } : {}),
+    artifacts,
+  };
+}
+
 async function fetchLatestRelease(repo, token) {
   const headers = {
     Accept: 'application/vnd.github+json',
@@ -137,20 +160,14 @@ async function main() {
       ? { url: `${ICON_BASE_URL}/icons/${appDef.id}.png`, sha256: appDef.icon.sha256 }
       : appDef.icon;
 
-    nextApps.push({
-      id: appDef.id,
-      name: appDef.name,
-      tagline: appDef.tagline,
-      description: appDef.description,
-      category: appDef.category,
-      latest_version: latestVersion,
-      min_launcher_version: appDef.min_launcher_version ?? '0.1.0',
-      changelog_url: release.html_url,
-      user_data_identifier: appDef.user_data_identifier,
-      icon,
-      ...(appDef.funding ? { funding: appDef.funding } : {}),
-      artifacts: matched.artifacts,
-    });
+    nextApps.push(
+      buildCatalogAppEntry(appDef, {
+        latestVersion,
+        changelogUrl: release.html_url,
+        icon,
+        artifacts: matched.artifacts,
+      }),
+    );
   }
 
   const nextFunding = registry.funding ?? [];

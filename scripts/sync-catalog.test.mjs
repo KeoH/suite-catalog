@@ -1,8 +1,14 @@
 // scripts/sync-catalog.test.mjs
 import assert from 'node:assert/strict';
 import { generateKeyPairSync, verify } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { extractSha256, matchArtifactsForRelease, signCatalogBytes } from './sync-catalog.mjs';
+import {
+  buildCatalogAppEntry,
+  extractSha256,
+  matchArtifactsForRelease,
+  signCatalogBytes,
+} from './sync-catalog.mjs';
 
 test('extractSha256 validates and normalizes GitHub release digest', () => {
   const validHex = 'A'.repeat(64);
@@ -73,4 +79,47 @@ test('matchArtifactsForRelease holds partial releases and missing digests', () =
   assert.equal(complete.incomplete, false);
   assert.equal(complete.artifacts['linux-x86_64'].sha256, validHash);
   assert.equal(complete.artifacts['windows-x86_64'].format, 'zip');
+});
+
+test('buildCatalogAppEntry preserves i18n when present and omits it when absent', () => {
+  const baseDef = {
+    id: 'demo',
+    name: 'Demo',
+    tagline: 'English tagline',
+    description: 'English description',
+    category: '2D Art',
+    min_launcher_version: '0.1.0',
+    user_data_identifier: 'dev.demo.app',
+  };
+  const common = {
+    latestVersion: '1.0.0',
+    changelogUrl: 'https://example.com/releases/v1.0.0',
+    icon: { url: 'https://example.com/icon.png', sha256: 'a'.repeat(64) },
+    artifacts: {},
+  };
+
+  const withoutI18n = buildCatalogAppEntry(baseDef, common);
+  assert.equal('i18n' in withoutI18n, false);
+
+  const esLocale = {
+    tagline: 'Eslogan en español',
+    description: 'Descripción en español',
+    category: 'Arte 2D',
+  };
+  const withI18n = buildCatalogAppEntry({ ...baseDef, i18n: { es: esLocale } }, common);
+  assert.deepEqual(withI18n.i18n, { es: esLocale });
+});
+
+test('apps-registry.json provides English defaults and Spanish i18n for every app', () => {
+  const registry = JSON.parse(readFileSync('apps-registry.json', 'utf8'));
+  assert.ok(Array.isArray(registry.apps) && registry.apps.length > 0);
+
+  for (const app of registry.apps) {
+    assert.ok(app.tagline?.trim(), `${app.id} missing English tagline`);
+    assert.ok(app.description?.trim(), `${app.id} missing English description`);
+    assert.ok(app.category?.trim(), `${app.id} missing English category`);
+    assert.ok(app.i18n?.es?.tagline?.trim(), `${app.id} missing Spanish tagline`);
+    assert.ok(app.i18n?.es?.description?.trim(), `${app.id} missing Spanish description`);
+    assert.ok(app.i18n?.es?.category?.trim(), `${app.id} missing Spanish category`);
+  }
 });

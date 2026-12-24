@@ -38,7 +38,6 @@ npm run serve:dev
 4. Actualiza `CATALOG_PUBLIC_KEY` en `../launcher/src-tauri/src/catalog.rs` con el array de 32 bytes impreso.
 5. *(Opcional)* Cuando tengas listas tus cuentas de donaciones, añade los enlaces en `funding` dentro de `apps-registry.json` (y añade el dominio al allowlist en `../launcher/src-tauri/capabilities/default.json` si usas un proveedor nuevo).
 6. El workflow unificado `.github/workflows/sync-catalog.yml` sincroniza, firma y despliega `public/` en GitHub Pages automáticamente en cada cambio de `apps-registry.json` / `public/icons/**`, en cada `cron` horario con cambios, vía `repository_dispatch` o al lanzarlo manualmente.
-7. Cuando `divyr` tenga repositorio y releases en GitHub, rellena su campo `repo` en `apps-registry.json`.
 
 ## Tests
 
