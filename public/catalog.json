@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T00:25:43.089Z",
+  "generated_at": "2026-12-24T01:53:13.430Z",
   "funding": [],
   "apps": [
     {
@@ -109,9 +109,9 @@
           "category": "Motor e IDE"
         }
       },
-      "latest_version": "0.13.0",
+      "latest_version": "0.13.1",
       "min_launcher_version": "0.1.0",
-      "changelog_url": "https://github.com/KeoH/Divyr/releases/tag/v0.13.0",
+      "changelog_url": "https://github.com/KeoH/Divyr/releases/tag/v0.13.1",
       "user_data_identifier": "divyr-studio",
       "icon": {
         "url": "https://keoh.github.io/suite-catalog/icons/divyr.png",
@@ -120,8 +120,8 @@
       "artifacts": {
         "linux-x86_64": {
           "format": "appimage",
-          "url": "https://github.com/KeoH/Divyr/releases/download/v0.13.0/divyr-studio_0.13.0_amd64.AppImage",
-          "sha256": "498230537e084b9e1f37f60f980cf3d2844d90fb1f630eb7d64fffefe52fda1b",
+          "url": "https://github.com/KeoH/Divyr/releases/download/v0.13.1/divyr-studio_0.13.1_amd64.AppImage",
+          "sha256": "ecfc45c8d4ede704916ca1351e3d7124e992bf9648b7c4a33173226aaf08a6e5",
           "size_bytes": 8075768,
           "executable": "DivyrStudio.AppImage"
         }
