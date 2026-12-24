@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T22:52:35.450Z",
+  "generated_at": "2026-12-24T00:00:12.579Z",
   "funding": [],
   "apps": [
     {
@@ -144,6 +144,30 @@
           "sha256": "64b41206f8d48c940e57b7b8bd03b375b2f311fed74bfccf6399fdc2aabe4499",
           "size_bytes": 83139064,
           "executable": "Lozet.AppImage"
+        }
+      }
+    },
+    {
+      "id": "cinetyr",
+      "name": "Cinetyr",
+      "tagline": "Compositor de vídeo y postproducción no lineal",
+      "description": "Montaje y postproducción no lineal para secuencias PNG de Celari, capas con transparencia y modos de mezcla, etalonaje en tiempo real con WebGL2, mezcla de audio, subtítulos (.srt) y exportación FFmpeg para cinemáticas de Divyr (con CLI/MCP headless).",
+      "category": "Vídeo y Cinemáticas",
+      "latest_version": "0.2.1",
+      "min_launcher_version": "0.1.0",
+      "changelog_url": "https://github.com/KeoH/Cinetyr/releases/tag/v0.2.1",
+      "user_data_identifier": "dev.cinetyr.studio",
+      "icon": {
+        "url": "https://keoh.github.io/suite-catalog/icons/cinetyr.png",
+        "sha256": "173edabaffe266c497dea90d13c0f21e8aba1207e85be94849d3f4e955d9dd4a"
+      },
+      "artifacts": {
+        "linux-x86_64": {
+          "format": "appimage",
+          "url": "https://github.com/KeoH/Cinetyr/releases/download/v0.2.1/cinetyr_0.2.1_amd64.AppImage",
+          "sha256": "77ac86bd047a0fcfa4cc9de09f47c1bbad7549285b0458280a3a48672e3338f1",
+          "size_bytes": 137275896,
+          "executable": "Cinetyr.AppImage"
         }
       }
     }
