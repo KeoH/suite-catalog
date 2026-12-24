@@ -1,14 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T00:00:12.579Z",
+  "generated_at": "2026-12-24T00:25:43.089Z",
   "funding": [],
   "apps": [
     {
       "id": "spritarium",
       "name": "Spritarium",
-      "tagline": "Estudio de pixel art y animación de sprites",
-      "description": "Pixel art y animación por fotogramas con capas no destructivas, timeline matricial, componentes reutilizables, hitboxes, sockets, 9-slice, exportación de Sprite Sheets + JSON y servidor MCP para agentes.",
-      "category": "Arte 2D",
+      "tagline": "Pixel art and sprite animation studio",
+      "description": "Frame-by-frame pixel art and animation with non-destructive layers, matrix timeline, reusable components, hitboxes, sockets, 9-slice, Sprite Sheets + JSON export, and an MCP server for agents.",
+      "category": "2D Art",
+      "i18n": {
+        "es": {
+          "tagline": "Estudio de pixel art y animación de sprites",
+          "description": "Pixel art y animación por fotogramas con capas no destructivas, timeline matricial, componentes reutilizables, hitboxes, sockets, 9-slice, exportación de Sprite Sheets + JSON y servidor MCP para agentes.",
+          "category": "Arte 2D"
+        }
+      },
       "latest_version": "0.3.0",
       "min_launcher_version": "0.1.0",
       "changelog_url": "https://github.com/KeoH/Spritarium/releases/tag/v0.3.0",
@@ -30,9 +37,16 @@
     {
       "id": "animatron",
       "name": "Animatron",
-      "tagline": "Editor de animación esquelética 2D",
-      "description": "Animación cutout y mesh para videojuegos con núcleo Rust compilado a WebAssembly zero-copy y renderizado WebGL2 en espacio cartesiano Y-Up.",
-      "category": "Animación 2D",
+      "tagline": "2D skeletal animation editor",
+      "description": "Cutout and mesh animation for games with a Rust core compiled to zero-copy WebAssembly and WebGL2 rendering in a Cartesian Y-Up space.",
+      "category": "2D Animation",
+      "i18n": {
+        "es": {
+          "tagline": "Editor de animación esquelética 2D",
+          "description": "Animación cutout y mesh para videojuegos con núcleo Rust compilado a WebAssembly zero-copy y renderizado WebGL2 en espacio cartesiano Y-Up.",
+          "category": "Animación 2D"
+        }
+      },
       "latest_version": "0.1.1",
       "min_launcher_version": "0.1.0",
       "changelog_url": "https://github.com/KeoH/Animatron/releases/tag/v0.1.1",
@@ -54,9 +68,16 @@
     {
       "id": "celari",
       "name": "Celari",
-      "tagline": "Estudio de animación vectorial 2D",
-      "description": "Herramientas vectoriales Bézier, timeline con keyframes, interpolaciones clásicas, símbolos reutilizables, sincronización de audio y CLI/MCP headless escrito en Rust con vello.",
-      "category": "Animación Vectorial",
+      "tagline": "2D vector animation studio",
+      "description": "Bézier vector tools, keyframe timeline, classic tweens, reusable symbols, audio sync, and a headless CLI/MCP written in Rust with vello.",
+      "category": "Vector Animation",
+      "i18n": {
+        "es": {
+          "tagline": "Estudio de animación vectorial 2D",
+          "description": "Herramientas vectoriales Bézier, timeline con keyframes, interpolaciones clásicas, símbolos reutilizables, sincronización de audio y CLI/MCP headless escrito en Rust con vello.",
+          "category": "Animación Vectorial"
+        }
+      },
       "latest_version": "0.1.0",
       "min_launcher_version": "0.1.0",
       "changelog_url": "https://github.com/KeoH/Celari/releases/tag/v0.1.0",
@@ -76,11 +97,49 @@
       }
     },
     {
+      "id": "divyr",
+      "name": "Divyr Studio",
+      "tagline": "DIV-inspired 2D/2.5D/3D engine & IDE",
+      "description": "Python 3.12+ runtime with Raylib and Pymunk/Rapier3D physics paired with a native Rust IDE (egui) featuring an FPG editor, pixel art, tilemaps, audio, and a live IPC inspector.",
+      "category": "Engine & IDE",
+      "i18n": {
+        "es": {
+          "tagline": "Motor 2D/2.5D/3D e IDE inspirado en DIV",
+          "description": "Runtime en Python 3.12+ con Raylib y físicas Pymunk/Rapier3D junto a un IDE nativo en Rust (egui) con editor FPG, pixel art, tilemaps, audio e inspector IPC en vivo.",
+          "category": "Motor e IDE"
+        }
+      },
+      "latest_version": "0.13.0",
+      "min_launcher_version": "0.1.0",
+      "changelog_url": "https://github.com/KeoH/Divyr/releases/tag/v0.13.0",
+      "user_data_identifier": "divyr-studio",
+      "icon": {
+        "url": "https://keoh.github.io/suite-catalog/icons/divyr.png",
+        "sha256": "e9bd211bb4900c7ac1b0fb6b8b7f69579a85cf454746c763111c43b86ecdabf5"
+      },
+      "artifacts": {
+        "linux-x86_64": {
+          "format": "appimage",
+          "url": "https://github.com/KeoH/Divyr/releases/download/v0.13.0/divyr-studio_0.13.0_amd64.AppImage",
+          "sha256": "498230537e084b9e1f37f60f980cf3d2844d90fb1f630eb7d64fffefe52fda1b",
+          "size_bytes": 8075768,
+          "executable": "DivyrStudio.AppImage"
+        }
+      }
+    },
+    {
       "id": "atelyr",
       "name": "Atelyr",
-      "tagline": "Estudio local-first de GDD, Kanban y Assets",
-      "description": "Documentación viva GDD con wikilinks y backlinks, tablero Kanban, enfoque de hoy y seguimiento de assets/placeholders sobre archivos Markdown compatibles con Git.",
-      "category": "Diseño y Producción",
+      "tagline": "Local-first GDD, Kanban & Assets studio",
+      "description": "Living GDD documentation with wikilinks and backlinks, Kanban board, daily focus, and asset/placeholder tracking built on Git-friendly Markdown files.",
+      "category": "Design & Production",
+      "i18n": {
+        "es": {
+          "tagline": "Estudio local-first de GDD, Kanban y Assets",
+          "description": "Documentación viva GDD con wikilinks y backlinks, tablero Kanban, enfoque de hoy y seguimiento de assets/placeholders sobre archivos Markdown compatibles con Git.",
+          "category": "Diseño y Producción"
+        }
+      },
       "latest_version": "0.2.0",
       "min_launcher_version": "0.1.0",
       "changelog_url": "https://github.com/KeoH/Atelyr/releases/tag/v0.2.0",
@@ -102,9 +161,16 @@
     {
       "id": "sonatyr",
       "name": "Sonatyr",
-      "tagline": "Estudio local-first de música adaptativa y audio",
-      "description": "Composición de música adaptativa y audio para videojuegos con síntesis SoundFont (.sf2), Piano Roll, partitura, stems y escenas, núcleo Rust reutilizable (sonatyr-core) y proyectos JSON modulares en .sonatyr/ compatibles con Git.",
-      "category": "Audio y Música",
+      "tagline": "Local-first adaptive music & audio studio",
+      "description": "Adaptive game music and audio composition with SoundFont (.sf2) synthesis, Piano Roll, score view, stems and scenes, reusable Rust core (sonatyr-core), and Git-friendly modular JSON projects in .sonatyr/.",
+      "category": "Audio & Music",
+      "i18n": {
+        "es": {
+          "tagline": "Estudio local-first de música adaptativa y audio",
+          "description": "Composición de música adaptativa y audio para videojuegos con síntesis SoundFont (.sf2), Piano Roll, partitura, stems y escenas, núcleo Rust reutilizable (sonatyr-core) y proyectos JSON modulares en .sonatyr/ compatibles con Git.",
+          "category": "Audio y Música"
+        }
+      },
       "latest_version": "0.3.0",
       "min_launcher_version": "0.1.0",
       "changelog_url": "https://github.com/KeoH/Sonatyr/releases/tag/v0.3.0",
@@ -126,9 +192,16 @@
     {
       "id": "lozet",
       "name": "Lozet",
-      "tagline": "Editor de tilesets, tilemaps y niveles pixel-perfect",
-      "description": "Edición sincronizada de tiles instanciados en vivo (estilo Pyxel Edit), transformaciones D4 sin duplicación, pinceles multitile, auto-tiling 4-bit, capas de entidades, deduplicación en Rust y exportación atómica a JSON, Tiled (.tmj) y Divyr (.tilemap.json + .dfpg).",
-      "category": "Diseño de Niveles",
+      "tagline": "Pixel-perfect tileset, tilemap & level editor",
+      "description": "Live synchronized instanced tile editing (Pyxel Edit style), D4 transforms without duplication, multitile brushes, 4-bit auto-tiling, entity layers, Rust deduplication, and atomic export to JSON, Tiled (.tmj), and Divyr (.tilemap.json + .dfpg).",
+      "category": "Level Design",
+      "i18n": {
+        "es": {
+          "tagline": "Editor de tilesets, tilemaps y niveles pixel-perfect",
+          "description": "Edición sincronizada de tiles instanciados en vivo (estilo Pyxel Edit), transformaciones D4 sin duplicación, pinceles multitile, auto-tiling 4-bit, capas de entidades, deduplicación en Rust y exportación atómica a JSON, Tiled (.tmj) y Divyr (.tilemap.json + .dfpg).",
+          "category": "Diseño de Niveles"
+        }
+      },
       "latest_version": "0.2.1",
       "min_launcher_version": "0.1.0",
       "changelog_url": "https://github.com/KeoH/Lozet/releases/tag/v0.2.1",
@@ -150,9 +223,16 @@
     {
       "id": "cinetyr",
       "name": "Cinetyr",
-      "tagline": "Compositor de vídeo y postproducción no lineal",
-      "description": "Montaje y postproducción no lineal para secuencias PNG de Celari, capas con transparencia y modos de mezcla, etalonaje en tiempo real con WebGL2, mezcla de audio, subtítulos (.srt) y exportación FFmpeg para cinemáticas de Divyr (con CLI/MCP headless).",
-      "category": "Vídeo y Cinemáticas",
+      "tagline": "Non-linear video compositor & post-production",
+      "description": "Non-linear editing and post-production for Celari PNG sequences, transparency layers and blend modes, real-time WebGL2 color grading, audio mixing, subtitles (.srt), and FFmpeg export for Divyr cinematics (with headless CLI/MCP).",
+      "category": "Video & Cinematics",
+      "i18n": {
+        "es": {
+          "tagline": "Compositor de vídeo y postproducción no lineal",
+          "description": "Montaje y postproducción no lineal para secuencias PNG de Celari, capas con transparencia y modos de mezcla, etalonaje en tiempo real con WebGL2, mezcla de audio, subtítulos (.srt) y exportación FFmpeg para cinemáticas de Divyr (con CLI/MCP headless).",
+          "category": "Vídeo y Cinemáticas"
+        }
+      },
       "latest_version": "0.2.1",
       "min_launcher_version": "0.1.0",
       "changelog_url": "https://github.com/KeoH/Cinetyr/releases/tag/v0.2.1",
